@@ -1,0 +1,23 @@
+/* ═══════════════ GRADE SEMANAL (tela) ═══════════════ */
+.gw{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh-xs);}
+.gt{width:100%;border-collapse:collapse;min-width:700px;background:var(--surface);}
+.gt th,.gt td{border:1px solid var(--line);}
+.gt thead th{background:var(--surface-2);color:var(--indigo);font-size:11.5px;font-weight:800;padding:11px 6px;text-align:center;letter-spacing:.01em;}
+.gt thead th:first-child{background:var(--surface-2);width:108px;color:var(--muted);}
+.hc{background:var(--surface-2);font-size:10.5px;font-weight:600;color:var(--muted);text-align:center;padding:8px 6px;vertical-align:middle;}
+.lc{background:var(--green-soft);color:var(--green-dark);font-size:10.5px;font-weight:700;text-align:center;padding:7px;vertical-align:middle;letter-spacing:.04em;text-transform:uppercase;}
+.ac{background:var(--surface);vertical-align:top;padding:0;min-width:120px;height:72px;cursor:pointer;transition:background .12s;}
+.ac:hover{background:var(--blue-soft);}
+.ac.er{background:var(--blue-soft);box-shadow:inset 0 0 0 1.5px rgba(123,104,255,.45);}
+.cc{padding:7px 9px;font-size:10px;line-height:1.45;}
+.cct{font-weight:700;color:var(--blue-mid);margin-bottom:4px;}
+.ccs{margin-top:4px;}
+.ccsl{font-size:8px;font-weight:700;text-transform:uppercase;color:var(--green-dark);letter-spacing:.04em;}
+.ccst{font-size:9px;color:#565b6b;}
+.ce{color:#cfc8b8;text-align:center;padding-top:26px;font-size:10px;}
+.erb{display:inline-block;background:var(--blue);color:white;font-size:8px;font-weight:700;padding:1.5px 6px;border-radius:5px;margin-bottom:3px;letter-spacing:.04em;text-transform:uppercase;}
+
+/* ═══════════════ REVISÃO ═══════════════ */
+.gf{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.gfb{border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;background:var(--surface);}
+.gfl{font-size:10.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:7px;margin-bottom:10px;}

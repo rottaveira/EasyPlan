@@ -1,0 +1,1 @@
+/* anti-flash: restaura sessão antes do paint */try{if(localStorage.getItem('pf_session'))document.body.classList.add('logged');}catch(e){}

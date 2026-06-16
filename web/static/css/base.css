@@ -1,0 +1,29 @@
+/* ═══ PLANO FÁCIL — Base Reset & Design Tokens ═══ */
+:root{
+  --indigo:#0F1533;
+  --blue:#7B68FF;--blue-mid:#5f4ce0;--blue-soft:#f0edff;--blue-ring:rgba(123,104,255,.20);
+  --green:#20BA7A;--green-dark:#17915f;--green-soft:#e6f7ef;
+  --purple:#7B68FF;--purple-soft:#f0edff;
+  --gold:#d97706;--amber-soft:#fdf3e3;
+  --red:#dc2626;--red-soft:#fdf1ef;
+  --gray-bg:#F6F4F1;--surface:#ffffff;--surface-2:#fbf9f4;
+  --line:#ebe5d9;--line-strong:#ddd6c8;
+  --muted:#6f7382;--ink:#24292E;
+  --r-sm:10px;--r:14px;--r-lg:18px;
+  --sh-xs:0 1px 2px rgba(15,19,51,.05);
+  --sh-sm:0 1px 2px rgba(15,19,51,.05),0 2px 4px rgba(15,19,51,.05);
+  --sh-md:0 4px 10px -2px rgba(15,19,51,.08),0 2px 4px -2px rgba(15,19,51,.05);
+  --sh-lg:0 14px 28px -8px rgba(15,19,51,.16),0 4px 10px -4px rgba(15,19,51,.06);
+  --pdf-blue:#1e3a6e;--pdf-blue-deep:#16305a;--pdf-green:#5aab3c;--pdf-green-dark:#3d7a28;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--gray-bg);color:var(--ink);font-size:14px;line-height:1.55;}
+::selection{background:var(--blue-soft);color:var(--blue-mid)}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:#d8d2c4;border-radius:8px;border:2px solid var(--gray-bg)}
+::-webkit-scrollbar-thumb:hover{background:#c5beae}
+button{font-family:inherit}
+:focus-visible{outline:none;box-shadow:0 0 0 3px var(--blue-ring)}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');

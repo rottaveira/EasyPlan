@@ -1,0 +1,4 @@
+/* ═══ HEADLINE SHAPES ═══ */
+.lgx-hl-wrap{position:relative;display:inline-block;}
+.lgx-hl-wrap em{font-style:normal;color:var(--blue);}
+.lgx-underline{position:absolute;left:-2px;bottom:-6px;width:calc(100% + 4px);height:11px;pointer-events:none;}

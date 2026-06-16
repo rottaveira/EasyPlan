@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="no-referrer">
+<title>Plano Facil</title>
+<link rel="stylesheet" href="/static/dist/app.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js" integrity="sha512-..."></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" integrity="sha512-..."></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c.7 4.2 2.6 6.1 7 6.8-4.4.7-6.3 2.6-7 6.8-.7-4.2-2.6-6.1-7-6.8 4.4-.7 6.3-2.6 7-6.8zM19 14c.35 2.1 1.3 3.05 3.4 3.4-2.1.35-3.05 1.3-3.4 3.4-.35-2.1-1.3-3.05-3.4-3.4 2.1-.35 3.05-1.3 3.4-3.4z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2z"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></symbol>
+<symbol id="i-clipboard" viewBox="0 0 24 24"><path d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M1 14h6"/><path d="M9 8h6"/><path d="M17 16h6"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M5 12h14"/></symbol>
+<symbol id="i-arrowr" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></symbol>
+<symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><path d="M17 8l-5-5-5 5"/><path d="M12 3v12"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6"/><path d="M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2"/></symbol>
+<symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></symbol>
+<symbol id="i-refresh" viewBox="0 0 24 24"><path d="M23 4v6h-6"/><path d="M1 20v-6h6"/><path d="M3.51 9a9 9 0 0114.85-3.36L23 10"/><path d="M1 14l4.64 4.36A9 9 0 0020.49 15"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M12 22v-9"/><path d="M12 13c-4.5 0-7.5-2.7-7.5-7.5C9.3 5.5 12 8.2 12 13z"/><path d="M12 13c4.5 0 7.5-2.7 7.5-7.5C14.7 5.5 12 8.2 12 13z"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+<symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+</svg>
+<!-- LOGIN -->
+<div class="login-wrap" id="login-wrap">
+  <div class="lgx">
+    <!-- ESQUERDA: vitrine do produto -->
+    <div class="lgx-left">
+      <div class="lgx-head">
+        <h1 class="lgx-title">
+          Planejar não precisa<br>
+          <span class="lgx-hl-wrap">
+            <em>consumir sua noite.</em>
+            <svg class="lgx-underline" viewBox="0 0 280 10" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="none">
+              <path d="M3 6.5 C 50 2, 120 9, 180 5 C 220 2, 255 7, 277 5" stroke="#7B68FF" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </h1>
+        <p class="lgx-sub">O Plano Fácil transforma suas ideias em planos completos e alinhados à BNCC.<br><b>Menos tempo montando, mais tempo ensinando.</b></p>
+        <div class="lgx-chips">
+          <span class="lgx-chip"><svg class="ic"><use href="#i-check"/></svg> Alinhado à BNCC</span>
+          <span class="lgx-chip chip-lilac"><svg class="ic"><use href="#i-spark"/></svg> Apoio com IA</span>
+          <span class="lgx-chip"><svg class="ic"><use href="#i-clipboard"/></svg> Pronto para aplicar</span>
+        </div>
+      </div>
+      <div class="lgx-stage">
+        <svg class="lgx-lines" viewBox="0 0 420 300" fill="none" aria-hidden="true">
+          <path d="M120 70 C 200 40, 240 110, 305 88" stroke="#7B68FF" stroke-width="1.6" stroke-dasharray="3 5" opacity=".55"/>
+          <path d="M150 190 C 220 230, 280 180, 340 215" stroke="#20BA7A" stroke-width="1.6" stroke-dasharray="3 5" opacity=".5"/>
+          <path d="M52 232l7 7M59 232l-7 7" stroke="#7B68FF" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+          <path d="M385 50c.5 3 1.9 4.4 4.9 4.9-3 .5-4.4 1.9-4.9 4.9-.5-3-1.9-4.4-4.9-4.9 3-.5 4.4-1.9 4.9-4.9z" fill="#7B68FF" opacity=".6"/>
+          <path d="M30 30c.4 2.4 1.5 3.5 3.9 3.9-2.4.4-3.5 1.5-3.9 3.9-.4-2.4-1.5-3.5-3.9-3.9 2.4-.4 3.5-1.5 3.9-3.9z" fill="#20BA7A" opacity=".55"/>
+        </svg>
+        <div class="lgx-card c1">
+          <div class="lgx-ct"><span class="lgx-ci"><svg class="ic"><use href="#i-doc"/></svg></span>Plano de aula</div>
+          <div class="sk" style="width:86%"></div><div class="sk" style="width:70%"></div><div class="sk" style="width:78%"></div>
+          <span class="badge-st st-ok" style="margin-top:8px"><svg class="ic" style="width:10px;height:10px"><use href="#i-check"/></svg> Pronto p/ aplicar</span>
+        </div>
+        <div class="lgx-card c2">
+          <div class="lgx-ct"><span class="lgx-ci" style="background:var(--green-soft);color:var(--green-dark)"><svg class="ic"><use href="#i-layers"/></svg></span>Materiais</div>
+          <div class="lgx-row"><span class="sk" style="width:58%"></span><span class="lgx-tag t-red">PPT</span></div>
+          <div class="lgx-row"><span class="sk" style="width:64%"></span><span class="lgx-tag t-blue">DOC</span></div>
+          <div class="lgx-row"><span class="sk" style="width:50%"></span><span class="lgx-tag t-green">PDF</span></div>
+        </div>
+        <div class="lgx-card c3">
+          <div class="lgx-ct"><span class="lgx-ci"><svg class="ic"><use href="#i-clipboard"/></svg></span>Avaliação</div>
+          <div class="lgx-row" style="align-items:center"><div style="flex:1"><div class="sk" style="width:80%"></div><div class="lgx-bar"><div style="width:85%"></div></div></div><span class="lgx-score">8,5</span></div>
+        </div>
+        <div class="lgx-card c4">
+          <div class="lgx-ct"><span class="lgx-ci" style="background:var(--green-soft);color:var(--green-dark)"><svg class="ic"><use href="#i-grid"/></svg></span>Adaptação à sua escola</div>
+          <div class="lgx-li"><svg class="ic"><use href="#i-check"/></svg> Estrutura do plano da coordenação</div>
+          <div class="lgx-li"><svg class="ic"><use href="#i-check"/></svg> PPP e matriz curricular</div>
+          <div class="lgx-li"><svg class="ic"><use href="#i-check"/></svg> Confessionalidade aplicada com cuidado</div>
+        </div>
+      </div>
+    </div>
+    <!-- DIREITA: card de acesso -->
+    <div class="lgx-right">
+      <div class="lgx-logo"><span class="lg" style="width:34px;height:34px;border-radius:10px"><svg class="ic ic-f" style="width:17px;height:17px"><use href="#i-spark"/></svg></span><span class="lgx-logo-t">Plano <em>Fácil</em><small>by <b>Derekh Edu</b></small></span></div>
+      <div class="lgx-hi">Acesse sua conta</div>
+      <div class="lgx-hisub">Entre para continuar planejando com propósito.</div>
+      <div class="fg" style="margin-top:20px;margin-bottom:12px"><label>Usuário ou e-mail</label>
+        <div class="login-field"><svg class="ic"><use href="#i-user"/></svg><input id="login-user" placeholder="voce@escola.com" autocomplete="username" onkeydown="if(event.key==='Enter')document.getElementById('login-pass').focus()"></div>
+      </div>
+      <div class="fg" style="margin-bottom:8px"><label>Senha</label>
+        <div class="login-field"><svg class="ic"><use href="#i-lock"/></svg><input id="login-pass" type="password" placeholder="Sua senha" autocomplete="current-password" onkeydown="if(event.key==='Enter')pfLogin()"><button class="lgx-eye" type="button" title="Mostrar senha" onclick="const p=document.getElementById('login-pass');p.type=p.type==='password'?'text':'password';"><svg class="ic"><use href="#i-eye"/></svg></button></div>
+      </div>
+      <div class="lgx-remember">
+        <label><input type="checkbox" checked style="width:auto;accent-color:var(--blue)"> Lembrar de mim</label>
+        <button class="lgx-link" onclick="pfSoon('Recuperação de senha chega junto com o multilogin.')">Esqueceu sua senha?</button>
+      </div>
+      <div class="login-err" id="login-err">Usuário ou senha inválidos. Tente novamente.</div>
+      <div class="login-err lgx-info" id="login-info"></div>
+      <button class="lgx-enter" onclick="pfLogin()">Entrar</button>
+      <div class="lgx-or"><span>ou continue com</span></div>
+      <button class="lgx-social" onclick="pfSoon('Login com Google chega junto com o multilogin.')"><svg viewBox="0 0 24 24" style="width:16px;height:16px"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09C6.22 6.86 8.87 4.75 12 4.75z"/></svg> Entrar com Google</button>
+      <button class="lgx-social" onclick="pfSoon('Login com Microsoft chega junto com o multilogin.')"><svg viewBox="0 0 24 24" style="width:15px;height:15px"><rect x="1" y="1" width="10" height="10" fill="#F25022"/><rect x="13" y="1" width="10" height="10" fill="#7FBA00"/><rect x="1" y="13" width="10" height="10" fill="#00A4EF"/><rect x="13" y="13" width="10" height="10" fill="#FFB900"/></svg> Entrar com Microsoft</button>
+      <div class="lgx-new">Novo por aqui? <button class="lgx-link" onclick="pfSoon('Criação de contas abre na fase do multilogin. Fale com a Derekh Edu!')">Criar conta</button></div>
+    </div>
+  </div>
+</div>
+<!-- Scripts: data first, then modules in dependency order -->
+<!-- Plano Facil - Build Production -->
+<script src="/static/dist/app.min.js"></script>
+</body>
+</html>

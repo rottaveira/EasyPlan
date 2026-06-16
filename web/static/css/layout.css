@@ -1,0 +1,21 @@
+/* ═══════════════ APP SHELL — sidebar + topbar ═══════════════ */
+.app{display:flex;min-height:100vh;}
+.sb{width:242px;flex-shrink:0;background:var(--indigo);color:#fff;display:flex;flex-direction:column;padding:18px 14px 14px;position:sticky;top:0;height:100vh;overflow-y:auto;}
+.sb::-webkit-scrollbar-thumb{background:rgba(255,255,255,.15);border:none;}
+.sb-brand{display:flex;align-items:center;gap:10px;padding:4px 8px 16px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:12px;}
+.sb-brand .hs{font-size:9.5px;}
+.sb-nav{display:flex;flex-direction:column;gap:3px;flex:1;}
+.sb-sec{font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.35);padding:14px 10px 5px;}
+.snav{display:flex;align-items:center;gap:9px;background:none;border:none;color:rgba(255,255,255,.72);font-size:13px;font-weight:600;padding:9px 12px;border-radius:10px;cursor:pointer;text-align:left;transition:all .15s;font-family:'Inter';width:100%;}
+.snav:hover{background:rgba(255,255,255,.07);color:#fff;}
+.snav.on{background:var(--blue);color:#fff;box-shadow:0 3px 12px rgba(123,104,255,.4);}
+.snav .soon{margin-left:auto;font-size:8.5px;font-weight:700;background:rgba(255,255,255,.12);padding:2px 7px;border-radius:99px;letter-spacing:.04em;text-transform:uppercase;color:rgba(255,255,255,.5);}
+.sb-tip{background:rgba(123,104,255,.14);border:1px solid rgba(123,104,255,.3);border-radius:12px;padding:11px 13px;font-size:11px;line-height:1.55;color:#cfc6ff;margin-top:12px;}
+.sb-foot{padding:12px 10px 2px;font-size:11px;font-weight:600;border-top:1px solid rgba(255,255,255,.08);margin-top:12px;color:rgba(255,255,255,.85);line-height:1.5;}
+.sb-foot span{font-weight:400;font-size:10px;color:rgba(255,255,255,.4);}
+.mc{flex:1;min-width:0;display:flex;flex-direction:column;}
+.tb{background:var(--surface);border-bottom:1px solid var(--line);padding:13px 28px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:50;}
+.tb-title{font-size:15px;font-weight:800;color:var(--indigo);letter-spacing:-.02em;}
+.tb .bdg{background:var(--blue-soft);border:1px solid #ded6ff;color:var(--blue-mid);}
+.steps{display:none;}
+body.fluxo-on .steps{display:flex;}

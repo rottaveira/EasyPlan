@@ -1,0 +1,5 @@
+/* ═══════════════ ABAS DE PLANOS ═══════════════ */
+.plan-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px;border-bottom:1px solid var(--line);padding-bottom:14px;}
+.ptab{padding:7px 15px;border-radius:99px;border:1px solid var(--line-strong);font-size:12.5px;font-weight:600;cursor:pointer;background:var(--surface);color:var(--muted);transition:all .15s;}
+.ptab:hover{border-color:var(--blue);color:var(--blue-mid);}
+.ptab.on{border-color:var(--blue);background:var(--blue);color:white;box-shadow:0 2px 10px rgba(123,104,255,.35);}

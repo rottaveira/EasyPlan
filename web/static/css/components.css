@@ -1,0 +1,9 @@
+/* ═══════════════ PADRONIZAÇÃO TELAS INTERNAS ═══════════════ */
+.upz-badge{display:inline-flex;width:52px;height:52px;border-radius:15px;background:var(--blue-soft);color:var(--blue-mid);align-items:center;justify-content:center;margin-bottom:12px;}
+.upz:hover .upz-badge,.upz.dg .upz-badge{background:var(--blue);color:#fff;}
+.sa-icon .ic{color:#92510a;}
+.sem-aula-er.bloqueado .sa-icon .ic{color:#a02020;}
+.msl{display:flex;align-items:center;gap:6px;}
+.msl .ic{color:var(--green-dark);flex-shrink:0;}
+.al .ic{vertical-align:-2px;}
+.gfl{display:flex;align-items:center;gap:6px;}
